@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kanban Project Manager
 
 ## Instructions
@@ -23,3 +24,6 @@ I can't wait to see your changes.
 When you've successfully built a Kanban app, if you'd like to post about it on LinkedIn and tag me, then I'll weigh in to amplify your success and draw more attention to your achievements.
 
 If you see other students doing this, please weigh in yourself to add your support and encouragement. It's so helpful for the community if we support each other.
+=======
+# kanban_board_app
+>>>>>>> fd97ec1ab907b7f7792366a6d27acb39dcf84a2e
