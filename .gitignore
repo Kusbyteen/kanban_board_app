@@ -1,0 +1,13 @@
+# Node and Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+
+# Local environment and generated files
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
